@@ -1,0 +1,12 @@
+body{
+background-color: rgb(41, 186, 253);
+}
+p{
+ color: chartreuse;
+}
+h1{
+    font-weight: bold;
+    color: chocolate;
+    text-align: center;
+    text-decoration: underline;
+}
