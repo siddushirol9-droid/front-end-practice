@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            background-color: lightgray;
+            flex-direction:row;
+            /* justify-content:space-around; */
+            align-items:center;
+            flex-wrap: wrap;
+            height: 200px;
+            gap: 10px;
+        }
+        .container{
+            display: flex;
+            gap: 100px;
+            flex-wrap: nowrap;
+            flex-wrap: wrap-reverse;
+        }
+        .container div{
+            background-color: lightgreen;
+            padding: 20px;
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>box 1</div>
+        <div>box 2</div>
+        <div>box 3</div>
+        <div>box 4</div>
+        <div>box 5</div>
+        <div>box 6</div>
+        <div>box 1</div>
+        <div>box 2</div>
+        <div>box 3</div>
+        <div>box 4</div>
+        <div>box 5</div>
+        <div>box 6</div>
+    </div>
+</body>
+</html>
